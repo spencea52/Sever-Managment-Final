@@ -1,5 +1,6 @@
- Milestone 1: 
+#  Milestone 1: 
 
+You are the junior systems administrator for a small service team. The team needs two shared folders on one Windows server and one Linux server. Readers only read the Published folder. Operators read Published and also create and edit files in Working. A retired test account must no longer be able to sign in. Nobody in these roles gets administrator rights, and the instructor must keep recovery access.
 
 
 # Part 2 
